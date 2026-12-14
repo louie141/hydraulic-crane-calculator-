@@ -7,5 +7,5 @@ A Python script I wrote to calculate the lever ratio, lifting force, and max wei
 - Outputs the lifting force (N) and maximum mass (g) the crane tip can lift.
 
 ## The Build
-![Plywood Hydraulic Crane](crane.jpg)
+<img src="crane.jpg" alt="Plywood Hydraulic Crane" width="400">
 Built using bolted plywood arms and equal-sized water syringes. I added a steel nut spacer between the parallel lifting arms to stop them pinching together and reduce pivot friction.
